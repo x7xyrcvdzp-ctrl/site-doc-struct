@@ -1,0 +1,115 @@
+header, nav, footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    padding: 0;
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    padding: 15px 25px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.nav-menu li a:hover {
+    color: #e67e22;
+}
+
+
+.qr-github {
+    position: fixed;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: -5px 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.qr-github img {
+    width: 80px;
+}
+
+
+.exam-table {
+    width: 95%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+.exam-table th, .exam-table td {
+    border: 1px solid #ccc;
+    padding: 12px;
+}
+
+.exam-table th {
+    background: #34495e;
+    color: white;
+}
+
+
+.modules-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.module-box {
+    background: white;
+    width: 300px;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+
+.info-box {
+    background: #ecf0f1;
+    padding: 20px;
+    width: 80%;
+    margin: auto;
+    border-left: 6px solid #e67e22;
+}
+
+
+.action-btn {
+    background: #e67e22;
+    color: white;
+    padding: 12px 25px;
+    margin: 10px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+footer {
+    background: #2c3e50;
+    color: white;
+}
+
+footer pre {
+    color: #f1c40f;
+}
+
+.copyright {
+    font-style: italic;
+}
